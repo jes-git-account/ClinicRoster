@@ -1,0 +1,1 @@
+window.CLINIC_API_BASE = 'https://clinic-roster-backend.onrender.com';
